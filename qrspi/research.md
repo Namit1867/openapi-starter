@@ -2,4 +2,4 @@
 
 The repository contains a package.json file, indicating this is a Node.js project.
 
-We should add a cache to speed this up.
+The current implementation does not have caching, which could impact performance on repeated operations.
