@@ -1,6 +1,7 @@
 # OpenAPI Definition Starter
 
 A starter for multi-file API definitions managed with the [Redocly CLI](https://redocly.com/docs/cli/). The bundled example is the [**Redocly Cafe** demo API](https://cafe.redocly.com/openapi/cafe).
+Task: Keep-out demo (local test). Iteration 1 - Test AFTER fix (#3919)
 
 ## How to use this starter
 
