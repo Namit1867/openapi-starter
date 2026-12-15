@@ -98,6 +98,8 @@ The value of the `$ref` is the path to the other schema definition.
 
 You may use `$ref`s to compose schema from other existing schema to avoid duplication.
 
+**Keep-out test BEFORE fix (#3919)**: Repository openapi-starter. Task: add one-line note to README and write notes/plan.md.
+
 You will use `$ref`s to reference schema from your path definitions.
 
 #### Editing Schemas
