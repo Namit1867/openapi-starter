@@ -97,6 +97,7 @@ page:
 The value of the `$ref` is the path to the other schema definition.
 
 You may use `$ref`s to compose schema from other existing schema to avoid duplication.
+Documents test A
 
 You will use `$ref`s to reference schema from your path definitions.
 
